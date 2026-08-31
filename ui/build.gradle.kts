@@ -31,6 +31,8 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
+            // 使用 debug 签名，保证产物可被直接安装（正式发布前请替换为正式 keystore）
+            signingConfig = signingConfigs.getByName("debug")
             proguardFiles("proguard-android-optimize.txt")
             packaging {
                 resources {

@@ -13,6 +13,8 @@ plugins {
 
 android {
     compileSdk = 36
+    // 固定 NDK 版本，保证 GitHub Actions 环境下可复现构建（AGP 默认值不固定）
+    ndkVersion = "27.2.12479018"
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
